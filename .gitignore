@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Stable Diffusion WebUI
+stable-diffusion-webui/venv/
+stable-diffusion-webui/models/**/*.safetensors
+stable-diffusion-webui/models/**/*.ckpt
+stable-diffusion-webui/models/**/*.pt
+stable-diffusion-webui/models/**/*.pth
+stable-diffusion-webui/outputs/
+stable-diffusion-webui/log/
+stable-diffusion-webui/textual_inversion/
+stable-diffusion-webui/embeddings/
+stable-diffusion-webui/*.log
+stable-diffusion-webui/config.json
+stable-diffusion-webui/ui-config.json
+stable-diffusion-webui/extensions/*/
+!stable-diffusion-webui/extensions/.gitkeep
+
+# AnimateDiff models (too large for git)
+stable-diffusion-webui/extensions/sd-webui-animatediff/model/*.safetensors
+stable-diffusion-webui/extensions/sd-webui-animatediff/model/*.ckpt
+
+# Generated content
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.webm
+!setup_workflow.png
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+*.log
+logs/
+*.tmp
+
+# Cache
+.cache/
+*.cache
+
+# Windows
+$RECYCLE.BIN/
+*.lnk
+
+# Temporary files
+tmp/
+temp/
+*.bak
